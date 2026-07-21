@@ -2,7 +2,11 @@
 
 public class EstoqueService{
 
-    public bool TemEstoque(int quantidade){
-        return quantidade > 0;
-    }
+    public bool TemEstoque(int quantidade)
+{
+    if (quantidade < 0)
+        throw new ArgumentException("A quantidade não pode ser negativa.");
+
+    return quantidade > 0;
+}
 }
