@@ -27,28 +27,3 @@ src/
 tests/
 ```
 
-## Roadmap
-
-### Sprint 0 - Fundamentos
-
-- [x] Criar Solution
-- [x] Criar Class Library
-- [x] Criar projeto de testes
-- [x] Configurar referência entre projetos
-- [x] Primeiro ciclo RED → GREEN
-- [ ] Assert.Throws()
-
----
-
-## Diário de Aprendizado
-
-### Sprint 0
-
-Conceitos estudados:
-
-- Solution
-- Class Library
-- xUnit
-- AAA (Arrange, Act, Assert)
-- Project Reference
-- Primeiro ciclo de TDD
